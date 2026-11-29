@@ -1,0 +1,38 @@
+[
+  {
+    "id": "programming-hand-notes",
+    "title_en": "Programming Fundamentals Hand Notes",
+    "title_bn": "প্রোগ্রামিং ফান্ডামেন্টালস হ্যান্ড নোটস",
+    "category": "Hand Notes",
+    "tier": "free",
+    "format": "PDF",
+    "author_name": "Bytographia Official",
+    "author_avatar": "byto_logo.webp",
+    "drive_url": "https://drive.google.com",
+    "downloads": 120
+  },
+  {
+    "id": "data-structures-cheat-sheet",
+    "title_en": "Data Structures Cheat Sheet",
+    "title_bn": "ডেটা স্ট্রাকচার চিট শিট",
+    "category": "Cheat Sheets",
+    "tier": "pro",
+    "format": "PDF",
+    "author_name": "Bytographia Official",
+    "author_avatar": "byto_logo.webp",
+    "drive_url": "https://drive.google.com",
+    "downloads": 120
+  },
+  {
+    "id": "web-development-roadmap",
+    "title_en": "Web Development Learning Roadmap",
+    "title_bn": "ওয়েব ডেভেলপমেন্ট শেখার রোডম্যাপ",
+    "category": "Roadmaps",
+    "tier": "free",
+    "format": "PDF",
+    "author_name": "Bytographia Official",
+    "author_avatar": "byto_logo.webp",
+    "drive_url": "https://drive.google.com",
+    "downloads": 120
+  }
+]

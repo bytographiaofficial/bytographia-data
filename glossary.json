@@ -1,0 +1,201 @@
+{
+  "ram": {
+    "term": "RAM",
+    "bn_title": "Random Access Memory (র‍্যাম)",
+    "summary": "র‍্যাম হলো কম্পিউটারের অস্থায়ী দ্রুতগতির মেমোরি যেখানে ঠিক এই মুহূর্তে চলা সফটওয়্যার ও ডেটা জমা থাকে। বিদ্যুৎ চলে গেলে এর সব তথ্য মুছে যায়।",
+    "example": "ram_capacity = \"16 GB DDR5\"",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Web & Systems Architecture: Zero to Pro",
+      "module": "Module B",
+      "lesson": "ওয়েব সিকিউরিটি: XSS ও SQL Injection অ্যাটাক প্রতিরোধ",
+      "tier": "pro",
+      "url": "learn.html?course=web-systems-pro&lesson=xss-and-sql-injection-defense"
+    }
+  },
+  "secondary-storage": {
+    "term": "Secondary Storage",
+    "bn_title": "সেকেন্ডারি স্টোরেজ (SSD / HDD)",
+    "summary": "কম্পিউটারের স্থায়ী মেমোরি যেখানে অপারেটিং সিস্টেম, সফটওয়্যার, ছবি ও কোড ফাইল চিরস্থায়ীভাবে জমা থাকে।",
+    "example": "storage = \"512 GB NVMe SSD\"",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Web & Systems Architecture: Zero to Pro",
+      "module": "Module B",
+      "lesson": "ওয়েব সিকিউরিটি: XSS ও SQL Injection অ্যাটাক প্রতিরোধ",
+      "tier": "pro",
+      "url": "learn.html?course=web-systems-pro&lesson=xss-and-sql-injection-defense"
+    }
+  },
+  "secondary storage": {
+    "term": "Secondary Storage",
+    "bn_title": "সেকেন্ডারি স্টোরেজ (SSD / HDD)",
+    "summary": "কম্পিউটারের স্থায়ী মেমোরি যেখানে অপারেটিং সিস্টেম, সফটওয়্যার, ছবি ও কোড ফাইল চিরস্থায়ীভাবে জমা থাকে।",
+    "example": "storage = \"512 GB NVMe SSD\"",
+    "custom": true,
+    "auto_generated": false,
+    "alias_of": "secondary-storage",
+    "found_in": {
+      "course": "Web & Systems Architecture: Zero to Pro",
+      "module": "Module B",
+      "lesson": "ওয়েব সিকিউরিটি: XSS ও SQL Injection অ্যাটাক প্রতিরোধ",
+      "tier": "pro",
+      "url": "learn.html?course=web-systems-pro&lesson=xss-and-sql-injection-defense"
+    }
+  },
+  "dom": {
+    "term": "DOM",
+    "bn_title": "Document Object Model (ডম)",
+    "summary": "ব্রাউজার যখন একটি HTML ফাইল পড়ে, তখন প্রতিটি ট্যাগকে একটি ট্রি (Tree) কাঠামোর অবজেক্টে রূপান্তর করে, যাকে DOM বলে।",
+    "example": "document.querySelector('h1').textContent = 'Updated';",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Web & Systems Architecture: Zero to Pro",
+      "module": "Module B",
+      "lesson": "ওয়েব সিকিউরিটি: XSS ও SQL Injection অ্যাটাক প্রতিরোধ",
+      "tier": "pro",
+      "url": "learn.html?course=web-systems-pro&lesson=xss-and-sql-injection-defense"
+    }
+  },
+  "cpu": {
+    "term": "CPU",
+    "bn_title": "Central Processing Unit (সিপিইউ)",
+    "summary": "সিপিইউ হলো কম্পিউটারের মস্তিষ্ক, যা Control Unit, ALU এবং Registers-এর মাধ্যমে সব নির্দেশনা প্রসেস করে।",
+    "example": "",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Web & Systems Architecture: Zero to Pro",
+      "module": "Module B",
+      "lesson": "ওয়েব সিকিউরিটি: XSS ও SQL Injection অ্যাটাক প্রতিরোধ",
+      "tier": "pro",
+      "url": "learn.html?course=web-systems-pro&lesson=xss-and-sql-injection-defense"
+    }
+  },
+  "semantic-html": {
+    "term": "Semantic HTML",
+    "bn_title": "সেমান্টিক HTML5",
+    "summary": "শুধু `<div>` ব্যবহার না করে অর্থবহ ট্যাগ (`<header>`, `<nav>`, `<main>`, `<article>`) ব্যবহার করার আন্তর্জাতিক নিয়ম।",
+    "example": "<main><article>Content</article></main>",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Web & Systems Architecture: Zero to Pro",
+      "module": "Module B",
+      "lesson": "ওয়েব সিকিউরিটি: XSS ও SQL Injection অ্যাটাক প্রতিরোধ",
+      "tier": "pro",
+      "url": "learn.html?course=web-systems-pro&lesson=xss-and-sql-injection-defense"
+    }
+  },
+  "semantic html": {
+    "term": "Semantic HTML",
+    "bn_title": "সেমান্টিক HTML5",
+    "summary": "শুধু `<div>` ব্যবহার না করে অর্থবহ ট্যাগ (`<header>`, `<nav>`, `<main>`, `<article>`) ব্যবহার করার আন্তর্জাতিক নিয়ম।",
+    "example": "<main><article>Content</article></main>",
+    "custom": true,
+    "auto_generated": false,
+    "alias_of": "semantic-html",
+    "found_in": {
+      "course": "Web & Systems Architecture: Zero to Pro",
+      "module": "Module B",
+      "lesson": "ওয়েব সিকিউরিটি: XSS ও SQL Injection অ্যাটাক প্রতিরোধ",
+      "tier": "pro",
+      "url": "learn.html?course=web-systems-pro&lesson=xss-and-sql-injection-defense"
+    }
+  },
+  "xss": {
+    "term": "XSS",
+    "bn_title": "Cross-Site Scripting (XSS)",
+    "summary": "একটি ওয়েব সিকিউরিটি দুর্বলতা যেখানে হ্যাকার ক্ষতিকর JavaScript কোড ইনজেক্ট করে অন্য ইউজারের ব্রাউজারে চালিয়ে দেয়।",
+    "example": "",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Web & Systems Architecture: Zero to Pro",
+      "module": "Module B",
+      "lesson": "ওয়েব সিকিউরিটি: XSS ও SQL Injection অ্যাটাক প্রতিরোধ",
+      "tier": "pro",
+      "url": "learn.html?course=web-systems-pro&lesson=xss-and-sql-injection-defense"
+    }
+  },
+  "variable": {
+    "term": "Variable",
+    "bn_title": "ভেরিয়েবল (চলক)",
+    "summary": "মেমোরিতে ডেটা জমা রাখার একটি নামযুক্ত পাত্র, যার মান প্রোগ্রাম চলাকালীন পরিবর্তন করা যায়।",
+    "example": "user_age = 21",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Python Engineering: Zero to Hero",
+      "module": "Module B",
+      "lesson": "পাইথন লিস্ট ও লুপ: একসাথে হাজারো ডেটা প্রসেস করার কৌশল",
+      "tier": "pro",
+      "url": "learn.html?course=python-zero-to-hero&lesson=python-lists-and-loops"
+    }
+  },
+  "python-interpreter": {
+    "term": "Python Interpreter",
+    "bn_title": "পাইথন ইন্টারপ্রেটার",
+    "summary": "যে প্রোগ্রামটি আমাদের লেখা পাইথন কোড লাইন-বাই-লাইন পড়ে মেশিন কোডে রূপান্তর করে রান করে।",
+    "example": "",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Python Engineering: Zero to Hero",
+      "module": "Module B",
+      "lesson": "পাইথন লিস্ট ও লুপ: একসাথে হাজারো ডেটা প্রসেস করার কৌশল",
+      "tier": "pro",
+      "url": "learn.html?course=python-zero-to-hero&lesson=python-lists-and-loops"
+    }
+  },
+  "python interpreter": {
+    "term": "Python Interpreter",
+    "bn_title": "পাইথন ইন্টারপ্রেটার",
+    "summary": "যে প্রোগ্রামটি আমাদের লেখা পাইথন কোড লাইন-বাই-লাইন পড়ে মেশিন কোডে রূপান্তর করে রান করে।",
+    "example": "",
+    "custom": true,
+    "auto_generated": false,
+    "alias_of": "python-interpreter",
+    "found_in": {
+      "course": "Python Engineering: Zero to Hero",
+      "module": "Module B",
+      "lesson": "পাইথন লিস্ট ও লুপ: একসাথে হাজারো ডেটা প্রসেস করার কৌশল",
+      "tier": "pro",
+      "url": "learn.html?course=python-zero-to-hero&lesson=python-lists-and-loops"
+    }
+  },
+  "python-list": {
+    "term": "Python List",
+    "bn_title": "পাইথন লিস্ট",
+    "summary": "একসাথে একাধিক মান ক্রমানুসারে রাখার একটি পরিবর্তনযোগ্য (Mutable) ডেটা স্ট্রাকচার।",
+    "example": "marks =",
+    "custom": true,
+    "auto_generated": false,
+    "found_in": {
+      "course": "Python Engineering: Zero to Hero",
+      "module": "Module B",
+      "lesson": "পাইথন লিস্ট ও লুপ: একসাথে হাজারো ডেটা প্রসেস করার কৌশল",
+      "tier": "pro",
+      "url": "learn.html?course=python-zero-to-hero&lesson=python-lists-and-loops"
+    }
+  },
+  "python list": {
+    "term": "Python List",
+    "bn_title": "পাইথন লিস্ট",
+    "summary": "একসাথে একাধিক মান ক্রমানুসারে রাখার একটি পরিবর্তনযোগ্য (Mutable) ডেটা স্ট্রাকচার।",
+    "example": "marks =",
+    "custom": true,
+    "auto_generated": false,
+    "alias_of": "python-list",
+    "found_in": {
+      "course": "Python Engineering: Zero to Hero",
+      "module": "Module B",
+      "lesson": "পাইথন লিস্ট ও লুপ: একসাথে হাজারো ডেটা প্রসেস করার কৌশল",
+      "tier": "pro",
+      "url": "learn.html?course=python-zero-to-hero&lesson=python-lists-and-loops"
+    }
+  }
+}

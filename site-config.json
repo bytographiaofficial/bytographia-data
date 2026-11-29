@@ -1,0 +1,168 @@
+{
+  "brand": {
+    "name": "BYTOGRAPHIA",
+    "tagline_en": "An Educational Initiative by Bytographia & Break The Logic. Learn, Build, and Grow with us. We build engineers, not just degree holders.",
+    "tagline_bn": "বাইটোগ্রাফিয়া ও ব্রেক দ্য লজিকের একটি শিক্ষামূলক উদ্যোগ। আমাদের সাথে শিখুন, তৈরি করুন এবং বেড়ে উঠুন। আমরা ডিগ্রিধারী নয়, ইঞ্জিনিয়ার তৈরি করি।",
+    "byto_logo": "byto_logo.webp",
+    "break_logo": "break_logo.webp",
+    "badge_en": "An Educational Project",
+    "badge_bn": "একটি শিক্ষামূলক প্রকল্প"
+  },
+  "maintenance_mode": false,
+  "maintenance_message_en": "We are upgrading our labs and servers. Back online shortly.",
+  "maintenance_message_bn": "আমরা আমাদের ল্যাব এবং সার্ভার আপগ্রেড করছি। খুব শীঘ্রই ফিরে আসছি।",
+  "blocked_pages": [],
+  "announcement": {
+    "enabled": true,
+    "badge_en": "New:",
+    "badge_bn": "নতুন:",
+    "text_en": "Ethical Hacking & Cloud IDE Playground are now live!",
+    "text_bn": "এথিক্যাল হ্যাকিং এবং ক্লাউড আইডিই প্লেগ্রাউন্ড এখন লাইভ!",
+    "link_text_en": "Explore Labs",
+    "link_text_bn": "ল্যাব দেখুন",
+    "link_url": "challenges.html"
+  },
+  "popup_notice": {
+    "id": "byto-launch-2026-v1",
+    "enabled": true,
+    "badge_en": "Platform Notice",
+    "badge_bn": "প্ল্যাটফর্ম নোটিশ",
+    "title_en": "Welcome to Bytographia v2.0",
+    "title_bn": "বাইটোগ্রাফিয়া ২.০-এ স্বাগতম",
+    "body_en": "Core engineering courses and free study materials are 100% open for every learner. Upgrade anytime for Pro AI limits, Cloud Studio Pro IDE, and verified skill certificates.",
+    "body_bn": "সকল শিক্ষার্থীর জন্য কোর ইঞ্জিনিয়ারিং কোর্স এবং ফ্রি স্টাডি ম্যাটেরিয়াল ১০০% উন্মুক্ত। প্রো এআই লিমিট, ক্লাউড স্টুডিও প্রো আইডিই এবং ভেরিফাইড সার্টিফিকেটের জন্য যেকোনো সময় আপগ্রেড করুন।",
+    "cta_text_en": "Explore Courses",
+    "cta_text_bn": "কোর্স দেখুন",
+    "cta_url": "courses.html"
+  },
+  "home_stats": {
+    "students": 2450,
+    "courses": 18,
+    "challenges": 120,
+    "materials": 85
+  },
+  "home_articles_count": 3,
+  "floating_countries": [
+    "Bangladesh",
+    "India",
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "Canada",
+    "Singapore",
+    "Japan"
+  ],
+  "faq_items": [
+    {
+      "q_en": "Why are Bytographia's core courses free while Pro, Studio IDE, and Certificates have paid tiers?",
+      "q_bn": "বাইটোগ্রাফিয়ার মূল কোর্সগুলো ফ্রি হলেও প্রো, স্টুডিও আইডিই এবং সার্টিফিকেট কেন পেইড?",
+      "a_en": "Our mission is simple: financial barriers should never stop anyone from learning Computer Science and Engineering. All core lessons, video guides, notes, and foundational problem sets are 100% free. Paid tiers cover high-compute Cloud Studio Pro IDE sandboxes, extended Byto AI mentorship limits, proctored module exam grading, and cryptographically verifiable certificates so the platform stays sustainable without ads.",
+      "a_bn": "আমাদের লক্ষ্য পরিষ্কার: অর্থের অভাবে যেন কারও কম্পিউটার সায়েন্স ও ইঞ্জিনিয়ারিং শেখা থেমে না যায়। তাই সকল মূল লেসন, গাইড, নোট এবং প্রাথমিক প্রবলেম সেট ১০০% ফ্রি। অন্যদিকে পেইড টিয়ারগুলো ক্লাউড স্টুডিও প্রো আইডিই স্যান্ডবক্স, বর্ধিত বাইটো এআই লিমিট, প্রক্টরড এক্সাম এবং ভেরিফাইড সার্টিফিকেটের সার্ভার খরচ বহন করে—ফলে প্ল্যাটফর্মটি বিজ্ঞাপনমুক্ত ও টেকসই থাকে।"
+    },
+    {
+      "q_en": "How do I verify a manual bKash or Nagad payment?",
+      "q_bn": "ম্যানুয়াল বিকাশ বা নগদ পেমেন্ট কীভাবে ভেরিফাই করবো?",
+      "a_en": "Go to Pricing, choose your plan or bundle, send the exact BDT amount to our official bKash or Nagad number, and submit your sender number and unique Transaction ID (TrxID). Admins verify submissions promptly and unlock your Pro, Studio Pro, or Certificate access immediately.",
+      "a_bn": "প্রাইসিং পেজে গিয়ে আপনার পছন্দের প্ল্যান নির্বাচন করুন, আমাদের অফিশিয়াল বিকাশ বা নগদ নম্বরে নির্ধারিত টাকা পাঠান এবং প্রেরকের নম্বর ও ইউনিক TrxID জমা দিন। অ্যাডমিন যাচাই করার সাথে সাথেই আপনার প্রো, স্টুডিও প্রো বা সার্টিফিকেট অ্যাক্সেস চালু হয়ে যাবে।"
+    },
+    {
+      "q_en": "Can I switch between English and Bangla anytime?",
+      "q_bn": "আমি কি যেকোনো সময় ইংরেজি ও বাংলার মধ্যে পরিবর্তন করতে পারবো?",
+      "a_en": "Yes. Every page, lesson interface, AI tutor, and dashboard supports instant one-click switching between English and Bangla while remembering your preference across sessions.",
+      "a_bn": "হ্যাঁ। প্রতিটি পেজ, লেসন ইন্টারফেস, এআই টিউটর এবং ড্যাশবোর্ডে এক ক্লিকেই ইংরেজি ও বাংলা ভাষা পরিবর্তন করা যায় এবং আপনার পছন্দ সংরক্ষিত থাকে।"
+    },
+    {
+      "q_en": "How does the Contributor 70/30 revenue share work?",
+      "q_bn": "কন্ট্রিবিউটরদের ৭০/৩০ রেভিনিউ শেয়ার কীভাবে কাজ করে?",
+      "a_en": "Verified engineering mentors and contributors can submit courses, challenges, and materials through the Contributor Hub. For paid premium bundles or materials attributed to a contributor, 70% of net revenue goes directly to the contributor's BDT wallet and 30% supports platform infrastructure.",
+      "a_bn": "ভেরিফাইড ইঞ্জিনিয়ারিং মেন্টর ও কন্ট্রিবিউটররা কন্ট্রিবিউটর হাবের মাধ্যমে কোর্স, চ্যালেঞ্জ ও ম্যাটেরিয়াল জমা দিতে পারেন। কন্ট্রিবিউটরের প্রিমিয়াম কনটেন্ট থেকে প্রাপ্ত নিট আয়ের ৭০% সরাসরি তাঁর ওয়ালেটে এবং ৩০% প্ল্যাটফর্ম অবকাঠামোয় যায়।"
+    }
+  ],
+  "about_content": {
+    "headline_en": "We Build Engineers, Not Just Degree Holders.",
+    "headline_bn": "আমরা শুধু ডিগ্রিধারী নয়, প্রকৃত ইঞ্জিনিয়ার তৈরি করি।",
+    "mission_en": "Bytographia and our media arm Break The Logic exist to dismantle rote memorization in tech education. We teach first-principles thinking, systems design, algorithms, and defensive cybersecurity in both Bangla and English.",
+    "mission_bn": "বাইটোগ্রাফিয়া এবং আমাদের মিডিয়া শাখা ব্রেক দ্য লজিক মুখস্থনির্ভর প্রযুক্তি শিক্ষা ভেঙে দেওয়ার লক্ষ্যে কাজ করে। আমরা বাংলা ও ইংরেজি উভয় ভাষায় ফার্স্ট-প্রিন্সিপলস থিংকিং, সিস্টেম ডিজাইন, অ্যালগরিদম এবং সাইবার সিকিউরিটি শেখাই।",
+    "vision_en": "A zero-gatekeeping engineering ecosystem across South Asia and beyond where any student with a browser can write real code, break logic flaws, earn verifiable credentials, and contribute back.",
+    "vision_bn": "দক্ষিণ এশিয়া ও বিশ্বজুড়ে এমন একটি উন্মুক্ত ইঞ্জিনিয়ারিং ইকোসিস্টেম গড়ে তোলা যেখানে ব্রাউজার থাকা যেকোনো শিক্ষার্থী বাস্তব কোড লিখতে, লজিক্যাল ত্রুটি বিশ্লেষণ করতে এবং ভেরিফাইড দক্ষতা অর্জন করতে পারে।"
+  },
+  "xp_rules": {
+    "lesson_complete": 5,
+    "module_exam": 10,
+    "challenge_solve": 15,
+    "daily_streak_bonus": 5
+  },
+  "ai_limits": {
+    "free_daily_messages": 20,
+    "pro_daily_messages": 500
+  },
+  "payment_methods": {
+    "bkash": {
+      "enabled": true,
+      "label": "bKash (Personal / Merchant)",
+      "number": "01700-000000",
+      "account_type": "Personal",
+      "qr_url": "assets/qr-bkash.webp",
+      "instructions_en": "Use Send Money to the bKash number above, include your email in reference, and enter the TrxID below.",
+      "instructions_bn": "উপরের বিকাশ নম্বরে Send Money করুন, রেফারেন্সে আপনার ইমেইল দিন এবং নিচে TrxID লিখুন।"
+    },
+    "nagad": {
+      "enabled": true,
+      "label": "Nagad (Personal)",
+      "number": "01800-000000",
+      "account_type": "Personal",
+      "qr_url": "assets/qr-nagad.webp",
+      "instructions_en": "Use Send Money to the Nagad number above, include your email in reference, and enter the TrxID below.",
+      "instructions_bn": "উপরের নগদ নম্বরে Send Money করুন, রেফারেন্সে আপনার ইমেইল দিন এবং নিচে TrxID লিখুন।"
+    }
+  },
+  "support": {
+    "telegram_username": "bytographia_support",
+    "email": "breakthelogic.official@gmail.com",
+    "hours_en": "10:00 AM – 10:00 PM (BST, GMT+6)",
+    "hours_bn": "সকাল ১০টা – রাত ১০টা (বাংলাদেশ সময়)"
+  },
+  "navigation": [
+    { "label_en": "Home", "label_bn": "হোম", "href": "index.html", "icon": "fa-solid fa-house" },
+    { "label_en": "Courses", "label_bn": "কোর্স", "href": "courses.html", "icon": "fa-solid fa-book" },
+    { "label_en": "Playground", "label_bn": "প্লেগ্রাউন্ড", "href": "playground.html", "icon": "fa-solid fa-terminal" },
+    { "label_en": "Challenges", "label_bn": "চ্যালেঞ্জ", "href": "challenges.html", "icon": "fa-solid fa-flag-checkered" },
+    { "label_en": "Materials", "label_bn": "ম্যাটেরিয়ালস", "href": "materials.html", "icon": "fa-solid fa-folder-open" },
+    { "label_en": "Pricing", "label_bn": "প্রাইসিং", "href": "pricing.html", "icon": "fa-solid fa-tag" }
+  ],
+  "footer_links": [
+    { "label_en": "All Courses", "label_bn": "সব কোর্স", "href": "courses.html" },
+    { "label_en": "Free Materials", "label_bn": "ফ্রি ম্যাটেরিয়ালস", "href": "materials.html" },
+    { "label_en": "Leaderboard", "label_bn": "লিডারবোর্ড", "href": "leaderboard.html" },
+    { "label_en": "Certifications", "label_bn": "সার্টিফিকেশন", "href": "certifications.html" },
+    { "label_en": "Contribute (70/30)", "label_bn": "কন্ট্রিবিউট করুন", "href": "contribute.html" },
+    { "label_en": "About Us", "label_bn": "আমাদের সম্পর্কে", "href": "about.html" },
+    { "label_en": "System Status", "label_bn": "সিস্টেম স্ট্যাটাস", "href": "status.html" },
+    { "label_en": "Legal & Privacy", "label_bn": "শর্তাবলী ও প্রাইভেসি", "href": "legal.html" }
+  ],
+  "contact": {
+    "phones": [
+      "+880 1700-000000"
+    ],
+    "address_en": "Dhaka, Bangladesh — Break The Logic Educational Hub",
+    "address_bn": "ঢাকা, বাংলাদেশ — ব্রেক দ্য লজিক এডুকেশনাল হাব",
+    "email": "breakthelogic.official@gmail.com"
+  },
+  "socials": [
+    { "name": "Facebook", "url": "https://facebook.com/bytographia", "icon": "fa-brands fa-facebook-f" },
+    { "name": "YouTube", "url": "https://youtube.com/@bytographia", "icon": "fa-brands fa-youtube" },
+    { "name": "GitHub", "url": "https://github.com/bytographia", "icon": "fa-brands fa-github" }
+  ],
+  "trusted_sources": [
+    { "name": "Break The Logic", "logo": "break_logo.webp" },
+    { "name": "Bytographia Labs", "logo": "byto_logo.webp" },
+    { "name": "Python Software Foundation", "logo": "https://cdn.simpleicons.org/python/a78bfa" },
+    { "name": "MDN Web Docs", "logo": "https://cdn.simpleicons.org/mdnwebdocs/3b82f6" },
+    { "name": "Linux Foundation", "logo": "https://cdn.simpleicons.org/linux/c4b5fd" },
+    { "name": "OWASP Security", "logo": "https://cdn.simpleicons.org/owasp/10b981" },
+    { "name": "GitHub Open Source", "logo": "https://cdn.simpleicons.org/github/e2e8f0" },
+    { "name": "Supabase", "logo": "https://cdn.simpleicons.org/supabase/10b981" }
+  ],
+  "copyright_en": "© 2026 Bytographia. All rights reserved. Designed & Developed by Bytographia.",
+  "copyright_bn": "© ২০২৬ বাইটোগ্রাফিয়া। সর্বস্বত্ব সংরক্ষিত। ডিজাইন ও ডেভেলপ করেছে বাইটোগ্রাফিয়া।"
+}

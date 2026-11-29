@@ -1,0 +1,41 @@
+{
+  "daily_free_limit": 0,
+  "daily_pro_limit": 100,
+  "default_models": [
+    {
+      "id": "gemini-2.5-flash",
+      "label": "Gemini 2.5 Flash",
+      "provider": "Gemini"
+    },
+    {
+      "id": "llama-3.3-70b-versatile",
+      "label": "Llama 3.3 70B Versatile",
+      "provider": "Groq"
+    },
+    {
+      "id": "openrouter/auto",
+      "label": "OpenRouter Auto",
+      "provider": "OpenRouter"
+    }
+  ],
+  "lofi_tracks": [
+    {
+      "id": "lofi-study-radio",
+      "title": "beats to relax/study to",
+      "artist": "Lofi Girl",
+      "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk"
+    },
+    {
+      "id": "lofi-synthwave-radio",
+      "title": "synthwave radio",
+      "artist": "Lofi Girl",
+      "url": "https://www.youtube.com/watch?v=4xDzrJKXOOY"
+    },
+    {
+      "id": "chillhop-radio",
+      "title": "jazzy & lofi hip hop beats",
+      "artist": "Chillhop Music",
+      "url": "https://www.youtube.com/watch?v=5yx6BWlEVcY"
+    }
+  ]
+}

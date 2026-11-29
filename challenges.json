@@ -1,0 +1,339 @@
+{
+  "categories": [
+    {
+      "id": "programming",
+      "name_en": "Programming",
+      "name_bn": "প্রোগ্রামিং",
+      "icon": "fa-solid fa-code",
+      "subcategories": ["Python", "C++", "Java", "JavaScript", "Rust"]
+    },
+    {
+      "id": "web",
+      "name_en": "Web Dev",
+      "name_bn": "ওয়েব ডেভ",
+      "icon": "fa-solid fa-globe",
+      "subcategories": ["HTML/CSS", "JavaScript", "React", "Node.js", "API"]
+    },
+    {
+      "id": "app",
+      "name_en": "App Dev",
+      "name_bn": "অ্যাপ ডেভ",
+      "icon": "fa-solid fa-mobile-screen",
+      "subcategories": ["Flutter", "React Native", "Swift", "Kotlin"]
+    },
+    {
+      "id": "ai",
+      "name_en": "AI & ML",
+      "name_bn": "এআই ও এমএল",
+      "icon": "fa-solid fa-brain",
+      "subcategories": ["Machine Learning", "Deep Learning", "NLP", "Computer Vision"]
+    },
+    {
+      "id": "llm",
+      "name_en": "LLM",
+      "name_bn": "এলএলএম",
+      "icon": "fa-solid fa-comment-dots",
+      "subcategories": ["Prompt Engineering", "RAG", "Fine-tuning"]
+    },
+    {
+      "id": "cyber",
+      "name_en": "Cyber Security",
+      "name_bn": "সাইবার সিকিউরিটি",
+      "icon": "fa-solid fa-shield-halved",
+      "subcategories": ["Web Hacking", "Network", "CTF", "Reverse Engineering"]
+    }
+  ],
+  "challenges": [
+    {
+      "id": "prog-fizzbuzz",
+      "title_en": "FizzBuzz Redux: Three Paradigms",
+      "title_bn": "ফিজবাজ রিডাক্স: তিন প্যারাডাইম",
+      "category": "programming",
+      "sub": "Python",
+      "difficulty": "noob",
+      "tags": ["Must"],
+      "short_desc_en": "Solve the classic gatekeeper using imperative, functional, and generator-based patterns.",
+      "short_desc_bn": "ইম্পারেটিভ, ফাংশনাল এবং জেনারেটর—এই তিন পদ্ধতিতে ক্লাসিক ফিজবাজ সমাধান করুন।",
+      "description_en": "Write clean, readable Python implementing FizzBuzz from 1 to 100 across three distinct paradigms inside a single module.",
+      "description_bn": "একটি ফাইলের ভেতরেই তিনটি ভিন্ন প্যারাডাইমে ১ থেকে ১০০ পর্যন্ত পরিচ্ছন্ন ও রিডেবল পাইথন ফিজবাজ কোড লিখুন।",
+      "mission": [
+        "Print numbers from 1 to 100 following standard FizzBuzz rules",
+        "Implement using classic if/else, list comprehension, and a lazy generator function",
+        "Verify output parity across all three functions with unit assertions"
+      ],
+      "rules": [
+        "Must use Python 3.10+",
+        "All three implementations must live in a single module",
+        "Standard library only—no external packages"
+      ],
+      "not_allowed": [
+        "No hardcoded output lists",
+        "No importing helper libraries outside builtins"
+      ],
+      "hints": [
+        "Use the modulo operator (%) to detect divisibility cleanly",
+        "Check divisibility by 15 before 3 or 5, or concatenate strings",
+        "Use `yield` inside your generator implementation"
+      ],
+      "time_limit_sec": 900,
+      "points": 50
+    },
+    {
+      "id": "prog-sort-arena",
+      "title_en": "Sorting Algorithm Arena",
+      "title_bn": "সর্টিং অ্যালগরিদম অ্যারেনা",
+      "category": "programming",
+      "sub": "Python",
+      "difficulty": "medium",
+      "tags": ["Mostly Liked", "New"],
+      "short_desc_en": "Implement 5 sorting algorithms from scratch and benchmark them on large datasets.",
+      "short_desc_bn": "নিজে থেকে ৫টি সর্টিং অ্যালগরিদম তৈরি করুন এবং বড় ডেটাসেটে বেঞ্চমার্ক করুন।",
+      "description_en": "Build Bubble, Insertion, Merge, Quick, and Heap sort without built-in sorters, then measure wall-clock performance with `time.perf_counter()`.",
+      "description_bn": "বিল্ট-ইন সর্ট ফাংশন ছাড়াই ৫টি সর্টিং অ্যালগরিদম ইমপ্লিমেন্ট করে টাইম ও স্পেস কমপ্লেক্সিটি বিশ্লেষণ করুন।",
+      "mission": [
+        "Implement Bubble, Insertion, Merge, Quick, and Heap sort",
+        "Benchmark O(n^2) vs O(n log n) algorithms on 100k+ random integers",
+        "Document time and space trade-offs clearly"
+      ],
+      "rules": [
+        "No built-in `sorted()` or `list.sort()`",
+        "Measure timing with `time.perf_counter()`"
+      ],
+      "not_allowed": [
+        "No external sorting libraries",
+        "No modifying input arrays without cloning between benchmark runs"
+      ],
+      "hints": [
+        "Merge sort guarantees O(n log n) with O(n) auxiliary space",
+        "Use randomized pivot selection in Quicksort to avoid worst-case inputs",
+        "Build a max-heap in-place for Heap sort"
+      ],
+      "time_limit_sec": 3600,
+      "points": 200
+    },
+    {
+      "id": "prog-graph-csr",
+      "title_en": "Memory-Efficient Graph Traversal",
+      "title_bn": "মেমোরি-দক্ষ গ্রাফ ট্রাভার্সাল",
+      "category": "programming",
+      "sub": "C++",
+      "difficulty": "hard",
+      "tags": ["Global Pick"],
+      "short_desc_en": "Run BFS and DFS across 10M edges while staying strictly under 200MB RAM.",
+      "short_desc_bn": "২০০ মেগাবাইট র‍্যামের মধ্যে থেকেই ১ কোটি এজের গ্রাফে BFS ও DFS চালান।",
+      "description_en": "Real-world graphs are massive. Design a cache-friendly representation and traverse disconnected components under tight memory constraints.",
+      "description_bn": "ক্যাশ-ফ্রেন্ডলি ডেটা স্ট্রাকচার ব্যবহার করে সীমিত মেমোরিতে বিশাল গ্রাফ ট্রাভার্স করুন।",
+      "mission": [
+        "Load a 10M-edge graph under 200MB total resident memory",
+        "Implement iterative BFS and DFS covering all disconnected components",
+        "Report peak RSS and traversal throughput"
+      ],
+      "rules": [
+        "Use C++17 or newer",
+        "Standard Template Library (STL) only"
+      ],
+      "not_allowed": [
+        "No external graph libraries such as Boost.Graph",
+        "No recursive DFS that risks stack overflow"
+      ],
+      "hints": [
+        "Store the graph in Compressed Sparse Row (CSR) layout",
+        "Use 32-bit unsigned integers (`uint32_t`) for vertex indices",
+        "Pre-allocate vectors with `reserve()`"
+      ],
+      "time_limit_sec": 5400,
+      "points": 400
+    },
+    {
+      "id": "web-infinite-slider",
+      "title_en": "60FPS Infinite Carousel",
+      "title_bn": "৬০এফপিএস ইনফিনিট ক্যারousel",
+      "category": "web",
+      "sub": "JavaScript",
+      "difficulty": "noob",
+      "tags": ["New"],
+      "short_desc_en": "Build a buttery-smooth, accessible infinite slider with zero external libraries.",
+      "short_desc_bn": "কোনো লাইব্রেরি ছাড়াই ৬০FPS-এ স্মুথ ও অ্যাক্সেসিবল ইনফিনিট স্লাইডার তৈরি করুন।",
+      "description_en": "Implement an accessible image and card slider supporting keyboard navigation, touch swipe, and seamless wrap-around transitions.",
+      "description_bn": "কীবোর্ড নেভিগেশন, টাচ সোয়াইপ ও অ্যাক্সেসিবিলিটি সহ একটি ইনফিনিট স্লাইডার তৈরি করুন।",
+      "mission": [
+        "Loop slides seamlessly in both directions",
+        "Support keyboard arrow keys and touch swipe",
+        "Pause auto-advance on hover and focus"
+      ],
+      "rules": [
+        "Pure HTML, CSS, and vanilla JavaScript only",
+        "Full ARIA labels and reduced-motion support"
+      ],
+      "not_allowed": [
+        "No Swiper, Splide, Slick, or jQuery"
+      ],
+      "hints": [
+        "Clone boundary slides for seamless wrap transitions",
+        "Animate with GPU-composited `transform: translate3d()`"
+      ],
+      "time_limit_sec": 1800,
+      "points": 100
+    },
+    {
+      "id": "web-jwt-rest-api",
+      "title_en": "REST API with JWT & Rate Limiting",
+      "title_bn": "JWT ও রেট লিমিটিং সহ REST API",
+      "category": "web",
+      "sub": "Node.js",
+      "difficulty": "medium",
+      "tags": ["Must"],
+      "short_desc_en": "Engineer a production-ready task API with authentication, hashing, and abuse protection.",
+      "short_desc_bn": "অথেনটিকেশন, পাসওয়ার্ড হ্যাশিং ও রেট লিমিটিং সহ প্রোডাকশন-মানের টাস্ক API তৈরি করুন।",
+      "description_en": "Design user signup, login, protected CRUD routes, bcrypt password hashing, and sliding-window rate limiting.",
+      "description_bn": "সাইন-আপ, লগইন, প্রোটেক্টেড CRUD রাউট এবং স্লাইডিং-উইন্ডো রেট লিমিটিং ইমপ্লিমেন্ট করুন।",
+      "mission": [
+        "Build signup, login, and protected task CRUD endpoints",
+        "Verify JWT bearer tokens in middleware",
+        "Enforce rate limiting on authentication endpoints"
+      ],
+      "rules": [
+        "Hash passwords with bcrypt or argon2",
+        "Load all secrets from environment variables"
+      ],
+      "not_allowed": [
+        "No plaintext passwords in storage",
+        "No leaking stack traces in 500 responses"
+      ],
+      "hints": [
+        "Return 401 for missing/invalid tokens and 429 for rate-limit hits",
+        "Validate request payloads before database queries"
+      ],
+      "time_limit_sec": 3600,
+      "points": 250
+    },
+    {
+      "id": "ai-linreg-scratch",
+      "title_en": "Linear Regression from Scratch",
+      "title_bn": "শূন্য থেকে লিনিয়ার রিগ্রেশন",
+      "category": "ai",
+      "sub": "Machine Learning",
+      "difficulty": "medium",
+      "tags": ["Must"],
+      "short_desc_en": "Implement vectorized gradient descent using only NumPy and compare with scikit-learn.",
+      "short_desc_bn": "শুধুমাত্র NumPy ব্যবহার করে ভেক্টরাইজড গ্রেডিয়েন্ট ডিসেন্ট ইমপ্লিমেন্ট করুন।",
+      "description_en": "Derive and code Mean Squared Error loss, weight gradients, and convergence plots without calling ML training libraries.",
+      "description_bn": "ML লাইব্রেরির রেডি ক্লাস ছাড়াই লস ফাংশন, গ্রেডিয়েন্ট আপডেট ও কনভার্জেন্স প্লট তৈরি করুন।",
+      "mission": [
+        "Implement vectorized gradient descent in NumPy",
+        "Plot training MSE loss across epochs",
+        "Compare learned weights against scikit-learn OLS"
+      ],
+      "rules": [
+        "Use NumPy and Matplotlib for implementation",
+        "Normalize features before gradient descent"
+      ],
+      "not_allowed": [
+        "No sklearn or PyTorch autograd inside your training loop"
+      ],
+      "hints": [
+        "Gradient: dW = (2/n) * X.T @ (y_pred - y)",
+        "Start with a learning rate around 0.01 after standardization"
+      ],
+      "time_limit_sec": 2700,
+      "points": 200
+    },
+    {
+      "id": "llm-rag-citations",
+      "title_en": "Cited RAG Knowledge Engine",
+      "title_bn": "সাইটেশনসহ RAG নলেজ ইঞ্জিন",
+      "category": "llm",
+      "sub": "RAG",
+      "difficulty": "hard",
+      "tags": ["Must", "New"],
+      "short_desc_en": "Build a document retrieval pipeline with semantic chunking and verifiable inline citations.",
+      "short_desc_bn": "সেমান্টিক চাংকিং এবং ভেরিফায়েবল সাইটেশনসহ একটি RAG পাইপলাইন তৈরি করুন।",
+      "description_en": "Ingest multi-page technical PDFs, index chunks into a vector store, retrieve top-k context, and enforce grounded answers with page citations.",
+      "description_bn": "টেকনিক্যাল পিডিএফ থেকে কনটেক্সট খুঁজে বের করে সঠিক সোর্স সাইটেশনসহ উত্তর জেনারেট করুন।",
+      "mission": [
+        "Ingest PDFs and split with paragraph-aware overlap",
+        "Index embeddings in a local vector store (FAISS/Chroma/pgvector)",
+        "Return grounded answers citing source file and page number"
+      ],
+      "rules": [
+        "Answers must explicitly refuse when context is missing",
+        "Every factual claim must map to a retrieved chunk ID"
+      ],
+      "not_allowed": [
+        "No fixed character slicing mid-sentence without overlap",
+        "No fabricated citations"
+      ],
+      "hints": [
+        "Combine BM25 keyword scores with cosine vector similarity",
+        "Pass chunk metadata (filename, page) into the prompt context"
+      ],
+      "time_limit_sec": 7200,
+      "points": 600
+    },
+    {
+      "id": "cyber-sqli-sandbox",
+      "title_en": "SQL Injection Defense & Lab",
+      "title_bn": "SQL ইনজেকশন ডিফেন্স ও ল্যাব",
+      "category": "cyber",
+      "sub": "Web Hacking",
+      "difficulty": "medium",
+      "tags": ["Must"],
+      "short_desc_en": "Audit a vulnerable authentication query, extract test records safely, and patch with parameterized SQL.",
+      "short_desc_bn": "দুর্বল অথেনটিকেশন কোয়েরি বিশ্লেষণ করুন এবং প্যারামিটারাইজড SQL দিয়ে ফিক্স করুন।",
+      "description_en": "Understand how string-concatenated SQL queries fail under untrusted input and remediate them using prepared statements.",
+      "description_bn": "স্ট্রিং কনক্যাটেনেশন SQL-এর ঝুঁকি বুঝুন এবং প্রিপেয়ার্ড স্টেটমেন্ট দিয়ে নিরাপদ কোড লিখুন।",
+      "mission": [
+        "Identify the injectable parameter in the sandbox login route",
+        "Document the vulnerable query structure and payload behavior",
+        "Refactor the endpoint using parameterized queries"
+      ],
+      "rules": [
+        "Operate strictly inside the provided local sandbox",
+        "Include a remediation diff in your report"
+      ],
+      "not_allowed": [
+        "No testing against external or live websites",
+        "No automated scanners such as sqlmap"
+      ],
+      "hints": [
+        "Inspect how single quotes terminate string literals in SQL",
+        "Use `$1` / `?` placeholders supported by your DB driver"
+      ],
+      "time_limit_sec": 2700,
+      "points": 220
+    },
+    {
+      "id": "cyber-ctf-qualifier",
+      "title_en": "Multi-Domain CTF Qualifier",
+      "title_bn": "মাল্টি-ডোমেইন CTF কোয়ালিফায়ার",
+      "category": "cyber",
+      "sub": "CTF",
+      "difficulty": "master",
+      "tags": ["Global Pick", "Trending"],
+      "short_desc_en": "Solve 5 layered challenges spanning Web, Crypto, Forensics, Reverse Engineering, and Misc.",
+      "short_desc_bn": "ওয়েব, ক্রিপ্টো, ফরেনসিক্স, রিভার্স ইঞ্জিনিয়ারিং ও মিস্ক মিলিয়ে ৫টি চ্যালেঞ্জ সমাধান করুন।",
+      "description_en": "An international-style CTF qualifier testing analytical rigor across five core security disciplines.",
+      "description_bn": "পাঁচটি মূল সিকিউরিটি ডোমেইনে আপনার বিশ্লেষণী দক্ষতা যাচাইয়ের জন্য আন্তর্জাতিক মানের CTF কোয়ালিফায়ার।",
+      "mission": [
+        "Exploit an IDOR + XSS chain in the sandbox web app",
+        "Decrypt a misconfigured XOR/RSA cipher challenge",
+        "Recover artifacts from a disk forensics image",
+        "Analyze a stripped ELF binary and craft a reproducible write-up"
+      ],
+      "rules": [
+        "Submit clear step-by-step write-ups alongside flags",
+        "Solo participation only"
+      ],
+      "not_allowed": [
+        "No flag sharing or brute-forcing submission endpoints",
+        "No out-of-scope network probing"
+      ],
+      "hints": [
+        "Start with Forensics and Web to build momentum",
+        "Use `checksec` and `objdump`/`gdb` before writing any binary exploit"
+      ],
+      "time_limit_sec": 14400,
+      "points": 1000
+    }
+  ]
+}
