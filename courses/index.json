@@ -1,0 +1,12 @@
+[
+  {
+    "course": "Complete HTML: Zero to 100% Job-Ready Web Architecture",
+    "course_slug": "complete-html-zero-to-pro",
+    "total_lessons": 1,
+    "first_lesson": "how-websites-work",
+    "tracks": [
+      "Track 1: Foundations"
+    ],
+    "tree_url": "data/courses/complete-html-zero-to-pro-tree.json"
+  }
+]

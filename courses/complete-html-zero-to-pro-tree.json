@@ -1,0 +1,73 @@
+{
+  "course": "Complete HTML: Zero to 100% Job-Ready Web Architecture",
+  "course_slug": "complete-html-zero-to-pro",
+  "total_lessons": 1,
+  "first_lesson": "how-websites-work",
+  "tracks": [
+    {
+      "id": "track-1-foundations",
+      "title": "Track 1: Foundations",
+      "order": 1,
+      "modules": [
+        {
+          "id": "track-1-foundations-module-a",
+          "letter": "A",
+          "title": "Web & HTML Foundations",
+          "track": "Track 1: Foundations",
+          "units": [
+            {
+              "id": "track-1-foundations-module-a-unit-1",
+              "label": "1",
+              "title": "How the Web Works",
+              "lessons": [
+                {
+                  "slug": "how-websites-work",
+                  "roman": "i",
+                  "lesson": "Lesson i",
+                  "title": "How Websites Work",
+                  "tier": "free",
+                  "order": 1,
+                  "xp": 5,
+                  "read_time": "12 min read",
+                  "required_exercises": 4,
+                  "prev_slug": null,
+                  "next_slug": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "track-1-foundations-module-a",
+      "letter": "A",
+      "title": "Web & HTML Foundations",
+      "track": "Track 1: Foundations",
+      "units": [
+        {
+          "id": "track-1-foundations-module-a-unit-1",
+          "label": "1",
+          "title": "How the Web Works",
+          "lessons": [
+            {
+              "slug": "how-websites-work",
+              "roman": "i",
+              "lesson": "Lesson i",
+              "title": "How Websites Work",
+              "tier": "free",
+              "order": 1,
+              "xp": 5,
+              "read_time": "12 min read",
+              "required_exercises": 4,
+              "prev_slug": null,
+              "next_slug": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
